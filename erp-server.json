@@ -1,23 +1,24 @@
 {
   "latest": {
-    "version": "1.3.11",
-    "releaseDate": "2026-11-28",
+    "version": "1.3.12",
+    "releaseDate": "2026-11-29",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Compras: anular una orden ya recibida (permiso propio por rol): saca lo recibido del inventario, quita su deuda y anula lo pagado por ella; lo pagado en efectivo vuelve a la caja",
-      "Nueva compra: el costo se llena con el ultimo costo de compra del producto (se puede cambiar)",
-      "Nueva pagina Compras > Productos por proveedor: cada producto puede tener varios proveedores; la orden de compra solo muestra los del proveedor elegido",
-      "Toda orden de compra lleva proveedor; la que no lo tiene va a 'Sin proveedor' (muestra los productos sin proveedor) y despues se asigna a su proveedor, que recibe la cuenta por pagar",
-      "Inventario > Entradas: filtro por proveedor",
-      "El kardex muestra el usuario que recibio cada compra",
-      "POS: una venta pendiente se puede sumar a la cuenta de una mesa en juego, y el stock de los productos baja al agregarlos a la cuenta"
+      "App de meseros: los meseros emparejan su celular con un QR (Usuarios > Celular) y reciben los llamados de servicio y tiza con Voy y Atendido, tambien en un reloj Wear OS",
+      "Pedidos desde el celular: se cargan a la cuenta y salen impresos en la barra (Parametros > Imprimir comandas en este equipo)",
+      "Correcciones de los meseros: quitar productos de un pedido o pasarlo a otra mesa; dentro de los minutos configurados lo hacen solos y despues lo aprueba la caja (permiso nuevo 'Aprobar las correcciones'). La barra recibe el papel de ANULADO o CAMBIO DE MESA",
+      "Parametros: minutos para que el mesero corrija un pedido, y 'Permitir vender sin existencias' (apagado, lo que no hay no se vende); los productos tienen la casilla 'Lleva inventario' para los servicios",
+      "POS: pasar productos de una cuenta a otra mesa en juego",
+      "Sesiones de usuario: ver y cerrar las sesiones abiertas de cada usuario; se cierran al cambiar la clave o desactivar el usuario",
+      "Auditoria: los productos que pidio cada mesero, las correcciones con su motivo y quien las aprobo",
+      "El servidor abre tambien el puerto 3443 (HTTPS) para los celulares: el instalador lo agrega al firewall"
     ],
     "windows": {
-      "fileName": "servidor-setup-1.3.11.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.11/servidor-setup-1.3.11.exe",
-      "sizeBytes": 410336650,
-      "sha256": "17b5f0a4ec81a29c5db9ee6bbb49c323943aef981d8bec1218daa4dae8452fca"
+      "fileName": "servidor-setup-1.3.12.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.12/servidor-setup-1.3.12.exe",
+      "sizeBytes": 141868874,
+      "sha256": "c0f6851f80c9780f7d89b20aa73dcf0b2c68d9034305536362bfd92e47661d0b"
     }
   }
 }
