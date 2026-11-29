@@ -1,18 +1,17 @@
 {
   "latest": {
-    "version": "1.2.3",
-    "releaseDate": "2026-11-22",
+    "version": "1.2.4",
+    "releaseDate": "2026-11-29",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Actualizacion automatica: al pulsar Descargar e instalar en Configuracion, el marcador descarga la version, la instala sin asistente y se vuelve a abrir solo al terminar",
-      "Esta mejora aplica a partir de la siguiente actualizacion: la instalacion de esta version todavia usa el asistente"
+      "Cuando un mesero atiende desde su celular el llamado de servicio de la mesa, la campana deja de sonar y parpadear en el marcador (requiere ERP 1.3.12)"
     ],
     "windows": {
-      "fileName": "marcador-setup-1.2.3.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.3/marcador-setup-1.2.3.exe",
-      "sizeBytes": 221805213,
-      "sha256": "2868566b607044e7501ffd9038dfce0ab30aee801fdd7366f6bd4d15b0471a6b"
+      "fileName": "marcador-setup-1.2.4.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.4/marcador-setup-1.2.4.exe",
+      "sizeBytes": 221023108,
+      "sha256": "3f43b80a082b3db2633f4183f2e10d5ba83c54a32b874d50a80531f08026be4e"
     }
   }
 }
