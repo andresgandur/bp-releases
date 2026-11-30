@@ -1,24 +1,17 @@
 {
   "latest": {
-    "version": "1.3.12",
-    "releaseDate": "2026-11-29",
+    "version": "1.3.14",
+    "releaseDate": "2026-11-30",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "App de meseros: los meseros emparejan su celular con un QR (Usuarios > Celular) y reciben los llamados de servicio y tiza con Voy y Atendido, tambien en un reloj Wear OS",
-      "Pedidos desde el celular: se cargan a la cuenta y salen impresos en la barra (Parametros > Imprimir comandas en este equipo)",
-      "Correcciones de los meseros: quitar productos de un pedido o pasarlo a otra mesa; dentro de los minutos configurados lo hacen solos y despues lo aprueba la caja (permiso nuevo 'Aprobar las correcciones'). La barra recibe el papel de ANULADO o CAMBIO DE MESA",
-      "Parametros: minutos para que el mesero corrija un pedido, y 'Permitir vender sin existencias' (apagado, lo que no hay no se vende); los productos tienen la casilla 'Lleva inventario' para los servicios",
-      "POS: pasar productos de una cuenta a otra mesa en juego",
-      "Sesiones de usuario: ver y cerrar las sesiones abiertas de cada usuario; se cierran al cambiar la clave o desactivar el usuario",
-      "Auditoria: los productos que pidio cada mesero, las correcciones con su motivo y quien las aprobo",
-      "El servidor abre tambien el puerto 3443 (HTTPS) para los celulares: el instalador lo agrega al firewall"
+      "App de meseros: cerrar la sesion desde el celular funciona (antes el boton no hacia nada), con un dialogo de la app que sirve tambien sin conexion con el ERP, y boton para escanear un QR nuevo cuando la sesion se cerro"
     ],
     "windows": {
-      "fileName": "terminal-setup-1.3.12.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.12/terminal-setup-1.3.12.exe",
-      "sizeBytes": 2668879,
-      "sha256": "b07214e1abbd3364793fec4e8738f6fd4daa4fb5c67b7b2ced113591fafa01c4"
+      "fileName": "terminal-setup-1.3.14.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.14/terminal-setup-1.3.14.exe",
+      "sizeBytes": 2666884,
+      "sha256": "d82815395fe2753ce802914a91af091f1b1328f761f9b6085e04d8ff4070d64e"
     }
   }
 }
