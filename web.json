@@ -1,19 +1,19 @@
 {
   "latest": {
-    "version": "1.0.16",
-    "releaseDate": "2026-11-11",
+    "version": "1.0.17",
+    "releaseDate": "2026-11-30",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Seccion destacada de la app del dueno (mi.billarplay.com): ventas, mesas, caja, crecimiento mes a mes, inventario con alertas y cuentas por cobrar y por pagar desde el celular",
-      "Entrada App del dueno en el menu y el pie, pregunta frecuente y modulo Acceso remoto",
-      "El menu superior ya no se corta en pantallas medianas"
+      "Seccion nueva de la app de meseros: avisos de servicio y tiza en el celular y el reloj, el salon con sus colores, pedidos impresos en la barra y correcciones con aprobacion de la caja",
+      "Novedad y modulo nuevos (App para los meseros, Comandas a la barra) y enlace App de meseros en el pie",
+      "Preguntas frecuentes: que necesitan los meseros, y la actualizacion de todas las mesas desde el ERP"
     ],
     "paquete": {
-      "fileName": "web-1.0.16.zip",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/web-v1.0.16/web-1.0.16.zip",
-      "sizeBytes": 2159039,
-      "sha256": "fadf8744d47ea1c699505493bef27c08c7e18a9a2b8dc418c27c90683ae2ae5f"
+      "fileName": "web-1.0.17.zip",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/web-v1.0.17/web-1.0.17.zip",
+      "sizeBytes": 2162973,
+      "sha256": "eca3bffb9d71c98ad999ac0ffd7698c0256564f3c4ae20b3e3bc979c558ebe1a"
     }
   }
 }
