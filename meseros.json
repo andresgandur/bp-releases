@@ -1,21 +1,18 @@
 {
   "latest": {
-    "version": "1.0.0",
-    "releaseDate": "2026-11-29",
+    "version": "1.0.2",
+    "releaseDate": "2026-11-30",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Primera versión: avisos de servicio y tiza en el celular y el reloj, con la app cerrada.",
-      "Emparejar el celular con el QR del ERP, sin contraseña.",
-      "Mesas con los colores de la pantalla del salón; abrir y reservar mesas.",
-      "Tomar pedidos desde la mesa, con el stock de cada producto: salen impresos en la barra.",
-      "Corregir un pedido enviado (quitar productos o pasarlo a otra mesa), con aprobación de la caja pasado el plazo."
+      "Cerrar la sesión funciona: antes el botón no hacía nada. Pregunta con un diálogo de la app y sirve también sin conexión con el ERP.",
+      "Si el ERP no responde al abrir la app, a los 15 segundos aparece «Sin conexión» con Reintentar y Cerrar sesión, en vez de una pantalla negra."
     ],
     "android": {
-      "fileName": "meseros-1.0.0.apk",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/meseros-v1.0.0/meseros-1.0.0.apk",
-      "sizeBytes": 13504372,
-      "sha256": "6b6f094ea62c3444a9b321fd6235f64d993fdaaaf0d45c8518c4fdd5154da841"
+      "fileName": "meseros-1.0.2.apk",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/meseros-v1.0.2/meseros-1.0.2.apk",
+      "sizeBytes": 13504376,
+      "sha256": "b3630573fb2914e39b028ca4b5f3cd52dfbfad93a1b16f07ea02691e156e0f1f"
     }
   }
 }
