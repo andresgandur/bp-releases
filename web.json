@@ -1,19 +1,22 @@
 {
   "latest": {
-    "version": "1.0.17",
-    "releaseDate": "2026-11-30",
+    "version": "1.0.18",
+    "releaseDate": "2026-12-01",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Seccion nueva de la app de meseros: avisos de servicio y tiza en el celular y el reloj, el salon con sus colores, pedidos impresos en la barra y correcciones con aprobacion de la caja",
-      "Novedad y modulo nuevos (App para los meseros, Comandas a la barra) y enlace App de meseros en el pie",
-      "Preguntas frecuentes: que necesitan los meseros, y la actualizacion de todas las mesas desde el ERP"
+      "Portada renovada y con mucho menos texto: titulo corto, tres piezas en tarjetas, novedades y modulos solo con su nombre, beneficios en cuatro frases",
+      "Animacion en la portada: el marcador suma un punto, sale el QR de la repeticion, un celular lo escanea y la ve",
+      "App del dueno: el celular de ejemplo tiene pestanas que se pueden tocar (Hoy, Ventas, Caja e Inventario)",
+      "App de meseros: celular con proporcion real y reloj con el aviso, los dos vibrando",
+      "Galeria en tres columnas que caben en el ancho; las fotos ya no se abren en grande ni se dejan guardar con clic derecho",
+      "Contacto: Colombia y toda Latinoamerica (migracion 0009)"
     ],
     "paquete": {
-      "fileName": "web-1.0.17.zip",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/web-v1.0.17/web-1.0.17.zip",
-      "sizeBytes": 2162973,
-      "sha256": "eca3bffb9d71c98ad999ac0ffd7698c0256564f3c4ae20b3e3bc979c558ebe1a"
+      "fileName": "web-1.0.18.zip",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/web-v1.0.18/web-1.0.18.zip",
+      "sizeBytes": 2155501,
+      "sha256": "9681951da480b38701540d0f5b749de60efa9d100b7b5a5a05568910bd4e28db"
     }
   }
 }
