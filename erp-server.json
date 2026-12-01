@@ -1,17 +1,19 @@
 {
   "latest": {
-    "version": "1.3.14",
-    "releaseDate": "2026-11-30",
+    "version": "1.3.15",
+    "releaseDate": "2026-12-01",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "App de meseros: cerrar la sesion desde el celular funciona (antes el boton no hacia nada), con un dialogo de la app que sirve tambien sin conexion con el ERP, y boton para escanear un QR nuevo cuando la sesion se cerro"
+      "Comandas: si ninguna terminal esta imprimiendo las comandas de los meseros, la caja lo avisa en rojo con un boton para configurarlo, y el celular del mesero lo dice al armar el pedido; en ambar si alguna lleva mas de 2 minutos esperando",
+      "Parametros > Impresion: dice que equipo imprime las comandas ahora y cuantas hay pendientes, y trae el boton Imprimir comanda de prueba",
+      "El log de la terminal registra si imprime las comandas (y si no, por que), cada comanda impresa y cada una que falla"
     ],
     "windows": {
-      "fileName": "servidor-setup-1.3.14.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.14/servidor-setup-1.3.14.exe",
-      "sizeBytes": 141863935,
-      "sha256": "5151fbc81bff1efa247a7b7dd1a1be388e63da09c162d68ec02c602e305c7158"
+      "fileName": "servidor-setup-1.3.15.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.15/servidor-setup-1.3.15.exe",
+      "sizeBytes": 141869691,
+      "sha256": "fbe99c9fb4316dc0275111afbbcf167fd5e994bfabfa5a85f4a0ae68d98ee44b"
     }
   }
 }
