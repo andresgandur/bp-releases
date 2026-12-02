@@ -1,23 +1,21 @@
 {
   "latest": {
-    "version": "1.3.16",
-    "releaseDate": "2026-12-01",
+    "version": "1.3.17",
+    "releaseDate": "2026-12-02",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Clientes: descuento fijo en porcentaje por cliente; solo lo asigna quien tenga el permiso 'Asignar el descuento fijo de los clientes'. Se aplica a productos, tiempo y chicos al elegir el cliente en la cuenta",
-      "Parametros: redondeo hacia arriba del total con descuento (por defecto a 100 pesos) y opcion para permitir siempre aumentar y disminuir productos en el POS, sin el plazo de segundos",
-      "POS: una venta directa que queda en $0 y sin productos se descarta sola al salir de ella",
-      "POS: mantener presionado un producto abre un teclado para escribir la cantidad (con el stock a la vista) y la cantidad de una linea de la cuenta se cambia tocandola",
-      "POS: la propina se cambia con un teclado en pantalla y botones de 5, 10, 15 y 20 %; tarjeta de cobro mas compacta, con mas espacio para los productos",
-      "Listas desplegables con el estilo de la aplicacion en tema claro y oscuro",
-      "Impresion: casilla 'Incluir copia de comanda' (apagada por defecto)"
+      "Cierre de caja: seccion DESCUENTOS con los de clientes y los manuales, cada cuenta con su numero, y lo vendido a precio de lista, menos descuentos, igual a lo vendido con descuentos",
+      "Reporte de ventas: total de descuentos (de clientes y manuales) y columna Descuento en el detalle; tambien en el impreso, el CSV y el ticket",
+      "Ventas por mesa: columna Descuento por mesa cuando los hubo",
+      "Ventas por producto: el descuento de la cuenta se reparte entre sus lineas, asi cada producto muestra lo que de verdad se cobro por el",
+      "Auditoria: los descuentos se leen claro (aplico, cambio o quito un descuento; asigno un cliente con descuento; cambio el descuento fijo de un cliente)"
     ],
     "windows": {
-      "fileName": "servidor-setup-1.3.16.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.16/servidor-setup-1.3.16.exe",
-      "sizeBytes": 141885482,
-      "sha256": "2c2d1bc3c61bc10164abb894a8023adbb861e5d3eb3f12b3ac6c8e1978410313"
+      "fileName": "servidor-setup-1.3.17.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.17/servidor-setup-1.3.17.exe",
+      "sizeBytes": 141873496,
+      "sha256": "803bdb696b77549c30456ae5e8940abf746d0b773aced96868222e4a0356fd20"
     }
   }
 }
