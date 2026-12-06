@@ -1,19 +1,17 @@
 {
   "latest": {
-    "version": "1.3.18",
-    "releaseDate": "2026-12-04",
+    "version": "1.3.19",
+    "releaseDate": "2026-12-06",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Reportes y cierre de caja: el descuento de cada cuenta (de cliente o manual) se reparte entre sus lineas, asi el tiempo de mesa, los chicos y los productos muestran lo que de verdad se cobro por ellos",
-      "Cierre de caja: TOTAL VENDIDO con los descuentos ya restados, tambien en el detalle por mesa",
-      "Reporte de ventas: En que se vendio muestra el descuento de cada concepto; Productos mas vendidos, ventas por mesa y el resumen diario del portal tambien restan el descuento"
+      "Acceso remoto: cuando BillarPlay contesta algo que no se entiende, el registro del servidor guarda el tipo de contenido y el comienzo de la respuesta, para saber quien contesto (antivirus, firewall o redireccion)"
     ],
     "windows": {
-      "fileName": "terminal-setup-1.3.18.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.18/terminal-setup-1.3.18.exe",
-      "sizeBytes": 2674233,
-      "sha256": "70f8fdc15dc2c6a5e50e4b1c9a6e7da95529f20da5abc12da6ad710aa1ae4638"
+      "fileName": "terminal-setup-1.3.19.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.19/terminal-setup-1.3.19.exe",
+      "sizeBytes": 2674327,
+      "sha256": "6acf2f1e1b26fcafc3c39628a84b1556653cf2dc30dbc5b0b6e3475381351dc5"
     }
   }
 }
