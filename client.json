@@ -1,17 +1,19 @@
 {
   "latest": {
-    "version": "1.2.6",
-    "releaseDate": "2026-11-30",
+    "version": "1.2.7",
+    "releaseDate": "2026-12-08",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Al actualizar desde el ERP, con internet el marcador solo instala exactamente la version publicada con su huella (mas seguridad en la red del local)"
+      "Video de demostracion con la mesa disponible: se activa en Configuracion > General y se elige a los cuantos minutos aparece; usa el video de pool o el de tres bandas y libres segun el tipo de mesa",
+      "Con pantalla adicional el video se ve alla; con una sola pantalla, en la principal. Se repite en bucle y se cierra al iniciar la mesa",
+      "Buchacara: las malas se pueden compensar tambien con 3 o mas jugadores (boton PUNTOS MALOS); se anula lo que todos tienen en comun"
     ],
     "windows": {
-      "fileName": "marcador-setup-1.2.6.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.6/marcador-setup-1.2.6.exe",
-      "sizeBytes": 221024591,
-      "sha256": "63fc2bf7c95f1fe5a3f4958dbdc8d343df5dd1a32e0e2952b6e53ae604179c56"
+      "fileName": "marcador-setup-1.2.7.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.7/marcador-setup-1.2.7.exe",
+      "sizeBytes": 242154274,
+      "sha256": "cf7531b3c8a7cda71b2630e0426d0ef23f6ae2dcb80029a765503916b380b77e"
     }
   }
 }
