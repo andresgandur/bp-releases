@@ -1,17 +1,18 @@
 {
   "latest": {
-    "version": "1.3.19",
-    "releaseDate": "2026-12-06",
+    "version": "1.3.20",
+    "releaseDate": "2026-12-08",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Acceso remoto: cuando BillarPlay contesta algo que no se entiende, el registro del servidor guarda el tipo de contenido y el comienzo de la respuesta, para saber quien contesto (antivirus, firewall o redireccion)"
+      "POS: la primera pestaña (Billar) se puede renombrar desde Categorias y mesas adicionales",
+      "POS: en los tres puntos, «Dividir la cuenta» ahora se llama «Apartar productos»"
     ],
     "windows": {
-      "fileName": "terminal-setup-1.3.19.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.19/terminal-setup-1.3.19.exe",
-      "sizeBytes": 2674327,
-      "sha256": "6acf2f1e1b26fcafc3c39628a84b1556653cf2dc30dbc5b0b6e3475381351dc5"
+      "fileName": "terminal-setup-1.3.20.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.20/terminal-setup-1.3.20.exe",
+      "sizeBytes": 2671364,
+      "sha256": "b0f2fa158e5ed26ef667987540e2b2ceda9d212242663a87538328ff1a02b400"
     }
   }
 }
