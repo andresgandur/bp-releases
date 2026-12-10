@@ -1,18 +1,19 @@
 {
   "latest": {
-    "version": "1.3.20",
-    "releaseDate": "2026-12-08",
+    "version": "1.3.21",
+    "releaseDate": "2026-12-10",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "POS: la primera pestaña (Billar) se puede renombrar desde Categorias y mesas adicionales",
-      "POS: en los tres puntos, «Dividir la cuenta» ahora se llama «Apartar productos»"
+      "Facturación electrónica: si FEEL pide el consecutivo, se explica que falta la resolución en el portal de FEEL",
+      "Facturación electrónica: los documentos vencidos se pueden emitir con la fecha de hoy (con autorización) o marcar como resueltos fuera del ERP",
+      "Facturación electrónica: la consulta de numeración se reintenta si al arrancar todavía no hay red"
     ],
     "windows": {
-      "fileName": "terminal-setup-1.3.20.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.20/terminal-setup-1.3.20.exe",
-      "sizeBytes": 2671364,
-      "sha256": "b0f2fa158e5ed26ef667987540e2b2ceda9d212242663a87538328ff1a02b400"
+      "fileName": "terminal-setup-1.3.21.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.21/terminal-setup-1.3.21.exe",
+      "sizeBytes": 2674291,
+      "sha256": "69536b63735d13c82c786a5fa6b30b20131393948afa905c591a0435e0c329d9"
     }
   }
 }
