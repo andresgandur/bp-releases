@@ -1,19 +1,19 @@
 {
   "latest": {
-    "version": "1.3.21",
-    "releaseDate": "2026-12-10",
+    "version": "1.3.22",
+    "releaseDate": "2026-12-11",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Facturación electrónica: si FEEL pide el consecutivo, se explica que falta la resolución en el portal de FEEL",
-      "Facturación electrónica: los documentos vencidos se pueden emitir con la fecha de hoy (con autorización) o marcar como resueltos fuera del ERP",
-      "Facturación electrónica: la consulta de numeración se reintenta si al arrancar todavía no hay red"
+      "Terminal junto al servidor: si se cae la red pasa sola a modo local (127.0.0.1) y se puede seguir vendiendo y cerrando mesas",
+      "Aviso «Modo local» o «Sin servidor» en la barra superior; al volver la red se reconecta sola a la IP y a las mesas",
+      "Con el WiFi apagado las ventas ya no se quedan esperando sin hacer nada"
     ],
     "windows": {
-      "fileName": "terminal-setup-1.3.21.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.21/terminal-setup-1.3.21.exe",
-      "sizeBytes": 2674291,
-      "sha256": "69536b63735d13c82c786a5fa6b30b20131393948afa905c591a0435e0c329d9"
+      "fileName": "terminal-setup-1.3.22.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.22/terminal-setup-1.3.22.exe",
+      "sizeBytes": 2673328,
+      "sha256": "7beb0a0923f6ed15f6c1c2dd16ea67315cff0a11e51c22c72beeee3edaf67c97"
     }
   }
 }
