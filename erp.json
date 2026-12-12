@@ -1,19 +1,19 @@
 {
   "latest": {
-    "version": "1.3.22",
-    "releaseDate": "2026-12-11",
+    "version": "1.3.23",
+    "releaseDate": "2026-12-12",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Terminal junto al servidor: si se cae la red pasa sola a modo local (127.0.0.1) y se puede seguir vendiendo y cerrando mesas",
-      "Aviso «Modo local» o «Sin servidor» en la barra superior; al volver la red se reconecta sola a la IP y a las mesas",
-      "Con el WiFi apagado las ventas ya no se quedan esperando sin hacer nada"
+      "Colmena: tarjetas con sensores en los contenedores de bolas que abren la mesa al sacar las bolas y detienen el reloj al guardarlas (se activa en Configuración → Colmena)",
+      "Colmena: con la caja cerrada la mesa se abre igual y el POS avisa; no se cargan productos ni se cobra hasta abrir la caja",
+      "Documentos electrónicos: nueva columna Monto en la lista"
     ],
     "windows": {
-      "fileName": "terminal-setup-1.3.22.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.22/terminal-setup-1.3.22.exe",
-      "sizeBytes": 2673328,
-      "sha256": "7beb0a0923f6ed15f6c1c2dd16ea67315cff0a11e51c22c72beeee3edaf67c97"
+      "fileName": "terminal-setup-1.3.23.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.23/terminal-setup-1.3.23.exe",
+      "sizeBytes": 2677091,
+      "sha256": "e3741380d3c1d2a4130113dc05ce7c76db84468495c0d6652cb1ba3f9bdd6fa5"
     }
   }
 }
