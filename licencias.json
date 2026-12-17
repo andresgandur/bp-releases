@@ -1,19 +1,17 @@
 {
   "latest": {
-    "version": "1.1.18",
+    "version": "1.1.19",
     "releaseDate": "2026-12-17",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Codigos BP: pantalla mas simple (solo el codigo generado, sin negocio ni ultimos codigos) que cabe sin desplazarse",
-      "Codigos BP: boton Escanear QR; al leer el QR del marcador o del ERP elige para que es, escribe el codigo y muestra la respuesta sola",
-      "Codigos BP: el QR tambien funciona con la camara del telefono (abre la app con el codigo)"
+      "Codigos BP: el lector de QR ya puede usar la camara (el servicio la tenia bloqueada para todas sus paginas)"
     ],
     "paquete": {
-      "fileName": "licencias-1.1.18.zip",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.18/licencias-1.1.18.zip",
-      "sizeBytes": 473178,
-      "sha256": "6ef15add56979113f0b7c884f19c8333da5203cfbfa30305ab634331d425de7d"
+      "fileName": "licencias-1.1.19.zip",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.19/licencias-1.1.19.zip",
+      "sizeBytes": 473291,
+      "sha256": "8bb994d0496d356a3be76ef9a0b955320df41d9919fb336aca65920877e60ac9"
     }
   }
 }
