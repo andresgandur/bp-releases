@@ -1,19 +1,20 @@
 {
   "latest": {
-    "version": "1.1.13",
-    "releaseDate": "2026-11-17",
+    "version": "1.1.14",
+    "releaseDate": "2026-12-17",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Mi Billar: avisos al celular (caja cerrada, venta anulada, productos bajo el minimo o sobre el maximo, ERP desconectado) que se activan, eligen o desactivan en Mas",
-      "Mi Billar: aviso de servidor desconectado cuando el ERP lleva mas de 45 minutos sin enviar informacion",
-      "Migracion 0008-portal-avisos: aplicarla desde Actualizaciones despues de instalar"
+      "Rol Tecnico y pagina Codigo de tecnico: genera la respuesta para entrar a la configuracion del marcador y a la cuenta admin del ERP, y registra quien la pidio",
+      "Mi Billar: en Hoy, «Ver las mesas» muestra cada mesa en uso, por cobrar, reservada, disponible o inactiva",
+      "Requiere TECNICOS_CLAVE_MAESTRA en includes/config.secretos.php",
+      "Migracion 0009-tecnicos: aplicarla desde Actualizaciones despues de instalar"
     ],
     "paquete": {
-      "fileName": "licencias-1.1.13.zip",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.13/licencias-1.1.13.zip",
-      "sizeBytes": 354902,
-      "sha256": "9c9151d620b78704b982f5f047a58817b1515041cf7b04df9e6bd43939e64d07"
+      "fileName": "licencias-1.1.14.zip",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.14/licencias-1.1.14.zip",
+      "sizeBytes": 362946,
+      "sha256": "1c564489b15877a9a581feab9c27184327942f3a69d51c8cd0f2c9d41fa6fe84"
     }
   }
 }
