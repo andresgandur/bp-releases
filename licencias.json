@@ -1,17 +1,17 @@
 {
   "latest": {
-    "version": "1.1.16",
+    "version": "1.1.17",
     "releaseDate": "2026-12-17",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "App del tecnico (/tecnico/): corrige «El formulario vencio» al entrar con usuario y contraseña"
+      "App del tecnico: el icono en el telefono ahora se llama «Codigos BP»"
     ],
     "paquete": {
-      "fileName": "licencias-1.1.16.zip",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.16/licencias-1.1.16.zip",
-      "sizeBytes": 419866,
-      "sha256": "ded5f822145276d06c04fd9951e1670f85fde3cb5a475807d5f1edc691eee089"
+      "fileName": "licencias-1.1.17.zip",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.17/licencias-1.1.17.zip",
+      "sizeBytes": 419847,
+      "sha256": "37d779f9a2fabfc1c584ea5f0db1b095b3ea3ce09f597299c6adcdbdffe50b09"
     }
   }
 }
