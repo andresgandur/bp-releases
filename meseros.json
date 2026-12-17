@@ -1,17 +1,18 @@
 {
   "latest": {
-    "version": "1.0.3",
-    "releaseDate": "2026-12-01",
+    "version": "1.0.4",
+    "releaseDate": "2026-12-17",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Sin conexión, Reintentar se queda en la misma pantalla con «Conectando…» y ya no muestra un instante la página de error del navegador con su dirección; si el ERP sigue sin responder, lo dice."
+      "Emparejar y conectarse al ERP por la red WiFi del local aunque esa red no tenga internet (celulares que pasaban a datos moviles, como algunos Samsung)",
+      "Mensajes de error mas claros al emparejar: certificado, tiempo de espera, conexion rechazada o sin WiFi"
     ],
     "android": {
-      "fileName": "meseros-1.0.3.apk",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/meseros-v1.0.3/meseros-1.0.3.apk",
+      "fileName": "meseros-1.0.4.apk",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/meseros-v1.0.4/meseros-1.0.4.apk",
       "sizeBytes": 13504376,
-      "sha256": "1e86afa5c023f3070a7bcab32ff39550cae243e2a19d50d530337dadd7378166"
+      "sha256": "16a0a16f0ebebaedf0ee7a0a238354170db10fdd952183422907b6c8eaa7b73b"
     }
   }
 }
