@@ -1,20 +1,19 @@
 {
   "latest": {
-    "version": "1.1.14",
+    "version": "1.1.15",
     "releaseDate": "2026-12-17",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Rol Tecnico y pagina Codigo de tecnico: genera la respuesta para entrar a la configuracion del marcador y a la cuenta admin del ERP, y registra quien la pidio",
-      "Mi Billar: en Hoy, «Ver las mesas» muestra cada mesa en uso, por cobrar, reservada, disponible o inactiva",
-      "Requiere TECNICOS_CLAVE_MAESTRA en includes/config.secretos.php",
-      "Migracion 0009-tecnicos: aplicarla desde Actualizaciones despues de instalar"
+      "App del tecnico para el telefono (/tecnico/): se instala como aplicacion y queda abierta sin volver a pedir la contraseña; genera las respuestas del acceso restringido del marcador y del ERP",
+      "Codigo de tecnico: lista de telefonos con la app y boton Quitar; desactivar el usuario le corta el acceso al instante",
+      "Migracion 0010-tecnico-dispositivos: aplicarla desde Actualizaciones despues de instalar"
     ],
     "paquete": {
-      "fileName": "licencias-1.1.14.zip",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.14/licencias-1.1.14.zip",
-      "sizeBytes": 362946,
-      "sha256": "1c564489b15877a9a581feab9c27184327942f3a69d51c8cd0f2c9d41fa6fe84"
+      "fileName": "licencias-1.1.15.zip",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.15/licencias-1.1.15.zip",
+      "sizeBytes": 419887,
+      "sha256": "53a27024b41d03d139f8435452e922656d117041f8aa1e06ee2d4f2e624684ec"
     }
   }
 }
