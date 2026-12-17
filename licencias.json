@@ -1,17 +1,19 @@
 {
   "latest": {
-    "version": "1.1.17",
+    "version": "1.1.18",
     "releaseDate": "2026-12-17",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "App del tecnico: el icono en el telefono ahora se llama «Codigos BP»"
+      "Codigos BP: pantalla mas simple (solo el codigo generado, sin negocio ni ultimos codigos) que cabe sin desplazarse",
+      "Codigos BP: boton Escanear QR; al leer el QR del marcador o del ERP elige para que es, escribe el codigo y muestra la respuesta sola",
+      "Codigos BP: el QR tambien funciona con la camara del telefono (abre la app con el codigo)"
     ],
     "paquete": {
-      "fileName": "licencias-1.1.17.zip",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.17/licencias-1.1.17.zip",
-      "sizeBytes": 419847,
-      "sha256": "37d779f9a2fabfc1c584ea5f0db1b095b3ea3ce09f597299c6adcdbdffe50b09"
+      "fileName": "licencias-1.1.18.zip",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/licencias-v1.1.18/licencias-1.1.18.zip",
+      "sizeBytes": 473178,
+      "sha256": "6ef15add56979113f0b7c884f19c8333da5203cfbfa30305ab634331d425de7d"
     }
   }
 }
