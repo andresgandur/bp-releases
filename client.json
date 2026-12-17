@@ -1,19 +1,17 @@
 {
   "latest": {
-    "version": "1.2.7",
-    "releaseDate": "2026-12-08",
+    "version": "1.2.8",
+    "releaseDate": "2026-12-17",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Video de demostracion con la mesa disponible: se activa en Configuracion > General y se elige a los cuantos minutos aparece; usa el video de pool o el de tres bandas y libres segun el tipo de mesa",
-      "Con pantalla adicional el video se ve alla; con una sola pantalla, en la principal. Se repite en bucle y se cierra al iniciar la mesa",
-      "Buchacara: las malas se pueden compensar tambien con 3 o mas jugadores (boton PUNTOS MALOS); se anula lo que todos tienen en comun"
+      "Configuracion: ya no usa la clave fija; se entra con un codigo de acceso restringido (reto y respuesta) que genera el personal de BillarPlay"
     ],
     "windows": {
-      "fileName": "marcador-setup-1.2.7.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.7/marcador-setup-1.2.7.exe",
-      "sizeBytes": 242154274,
-      "sha256": "cf7531b3c8a7cda71b2630e0426d0ef23f6ae2dcb80029a765503916b380b77e"
+      "fileName": "marcador-setup-1.2.8.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.8/marcador-setup-1.2.8.exe",
+      "sizeBytes": 242155069,
+      "sha256": "15fec20820a1da624ae63bf6d1d693d2ed9e4f49e50f187c31d7bc995859d725"
     }
   }
 }
