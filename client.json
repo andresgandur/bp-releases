@@ -1,17 +1,17 @@
 {
   "latest": {
-    "version": "1.2.8",
-    "releaseDate": "2026-12-17",
+    "version": "1.2.9",
+    "releaseDate": "2026-12-19",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Configuracion: ya no usa la clave fija; se entra con un codigo de acceso restringido (reto y respuesta) que genera el personal de BillarPlay"
+      "Acceso restringido a la configuracion: QR con el codigo al lado del teclado para leerlo desde la app Codigos BP; se puede seguir escribiendo a mano"
     ],
     "windows": {
-      "fileName": "marcador-setup-1.2.8.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.8/marcador-setup-1.2.8.exe",
-      "sizeBytes": 242155069,
-      "sha256": "15fec20820a1da624ae63bf6d1d693d2ed9e4f49e50f187c31d7bc995859d725"
+      "fileName": "marcador-setup-1.2.9.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.9/marcador-setup-1.2.9.exe",
+      "sizeBytes": 242155516,
+      "sha256": "7091cbbf89dfb5e3ca2f51a684691c43b8a2692a2d8a6fc683be1dfb7ddd3db8"
     }
   }
 }
