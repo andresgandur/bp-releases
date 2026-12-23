@@ -1,17 +1,18 @@
 {
   "latest": {
-    "version": "1.2.9",
-    "releaseDate": "2026-12-19",
+    "version": "1.2.10",
+    "releaseDate": "2026-12-23",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Acceso restringido a la configuracion: QR con el codigo al lado del teclado para leerlo desde la app Codigos BP; se puede seguir escribiendo a mano"
+      "Reportar una incidencia: mantener presionado el logo del menu 3 segundos abre un formulario que crea el ticket en soporte con el registro y la version, y muestra el numero",
+      "Academia renovada: ya viene dentro del marcador y se abre a pantalla completa; no hay que instalarla aparte"
     ],
     "windows": {
-      "fileName": "marcador-setup-1.2.9.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.9/marcador-setup-1.2.9.exe",
-      "sizeBytes": 242155516,
-      "sha256": "7091cbbf89dfb5e3ca2f51a684691c43b8a2692a2d8a6fc683be1dfb7ddd3db8"
+      "fileName": "marcador-setup-1.2.10.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.10/marcador-setup-1.2.10.exe",
+      "sizeBytes": 242504481,
+      "sha256": "9130ce17e5598603aa38fff7ae91d88947ba0d27fd5e12f933a0ced1aebd7a89"
     }
   }
 }
