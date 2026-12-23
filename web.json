@@ -1,22 +1,19 @@
 {
   "latest": {
-    "version": "1.0.18",
-    "releaseDate": "2026-12-01",
+    "version": "1.0.19",
+    "releaseDate": "2026-12-23",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Portada renovada y con mucho menos texto: titulo corto, tres piezas en tarjetas, novedades y modulos solo con su nombre, beneficios en cuatro frases",
-      "Animacion en la portada: el marcador suma un punto, sale el QR de la repeticion, un celular lo escanea y la ve",
-      "App del dueno: el celular de ejemplo tiene pestanas que se pueden tocar (Hoy, Ventas, Caja e Inventario)",
-      "App de meseros: celular con proporcion real y reloj con el aviso, los dos vibrando",
-      "Galeria en tres columnas que caben en el ancho; las fotos ya no se abren en grande ni se dejan guardar con clic derecho",
-      "Contacto: Colombia y toda Latinoamerica (migracion 0009)"
+      "Soporte: recibe los reportes de incidencias que mandan el marcador, Android y el ERP (con version, registro y nombre del cliente), a traves del servidor de licencias (migracion 0010)",
+      "Los tickets de las apps quedan en la empresa de la licencia, solo los ve el equipo de soporte y avisan por correo al tecnico",
+      "Requiere SOPORTE_API_CLAVE en app/config.local.php, la misma que en el servidor de licencias; sin ella la recepcion queda apagada"
     ],
     "paquete": {
-      "fileName": "web-1.0.18.zip",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/web-v1.0.18/web-1.0.18.zip",
-      "sizeBytes": 2155501,
-      "sha256": "9681951da480b38701540d0f5b749de60efa9d100b7b5a5a05568910bd4e28db"
+      "fileName": "web-1.0.19.zip",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/web-v1.0.19/web-1.0.19.zip",
+      "sizeBytes": 2161052,
+      "sha256": "a74bdb5746175faf0f35dadd3cefb3cad54fd84699989ea685563c39fb74849c"
     }
   }
 }
