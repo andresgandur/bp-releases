@@ -1,17 +1,18 @@
 {
   "latest": {
-    "version": "1.3.26",
-    "releaseDate": "2026-12-19",
+    "version": "1.3.28",
+    "releaseDate": "2026-12-23",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Respaldo en la nube: si el almacenamiento rechaza la subida se explica el motivo (clave, bucket o permiso) y el boton «Usar la de fabrica» vuelve al almacenamiento de BillarPlay borrando una clave propia equivocada"
+      "Facturacion DIAN: las sesiones largas de mesa (mas de 200 minutos) ya no se rechazan con «El documento no cuadra» por el redondeo del precio por minuto; en esos casos la linea sale como 1 por el valor completo",
+      "Reportar una incidencia: boton del salvavidas arriba, con comentario, imagenes, captura de pantalla y pegar con Ctrl+V; crea el ticket en soporte con el registro y la version, y muestra el numero"
     ],
     "windows": {
-      "fileName": "servidor-setup-1.3.26.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.26/servidor-setup-1.3.26.exe",
-      "sizeBytes": 141895633,
-      "sha256": "372f2181d92acef488292c9a9554f4c45ca2cef05ecf9b69e943a3ab32ea0b89"
+      "fileName": "servidor-setup-1.3.28.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.28/servidor-setup-1.3.28.exe",
+      "sizeBytes": 141897455,
+      "sha256": "58391a41e1221e1dcb062856e413f774ae07b6fa2d04f84d4e9aa4207011ccb1"
     }
   }
 }
