@@ -1,18 +1,18 @@
 {
   "latest": {
-    "version": "1.2.10",
-    "releaseDate": "2026-12-23",
+    "version": "1.2.11",
+    "releaseDate": "2026-12-24",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Reportar una incidencia: mantener presionado el logo del menu 3 segundos abre un formulario que crea el ticket en soporte con el registro y la version, y muestra el numero",
-      "Academia renovada: ya viene dentro del marcador y se abre a pantalla completa; no hay que instalarla aparte"
+      "Textos mas grandes: los botones, nombres, reloj y campos del marcador usan por defecto el mayor tamaño que cabe, sin cambiar el tamaño de los recuadros. Los tamaños elegidos a mano en el constructor se respetan",
+      "El reloj ya no se encima con los iconos cuando el panel central es angosto"
     ],
     "windows": {
-      "fileName": "marcador-setup-1.2.10.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.10/marcador-setup-1.2.10.exe",
-      "sizeBytes": 242504481,
-      "sha256": "9130ce17e5598603aa38fff7ae91d88947ba0d27fd5e12f933a0ced1aebd7a89"
+      "fileName": "marcador-setup-1.2.11.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/client-v1.2.11/marcador-setup-1.2.11.exe",
+      "sizeBytes": 242507259,
+      "sha256": "b9457d21e9d46633c25a59cebeeb2bb494010973a06464768eab0fb231d512a3"
     }
   }
 }
