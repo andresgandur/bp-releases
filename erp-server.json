@@ -1,18 +1,17 @@
 {
   "latest": {
-    "version": "1.3.28",
-    "releaseDate": "2026-12-23",
+    "version": "1.3.29",
+    "releaseDate": "2026-12-24",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Facturacion DIAN: las sesiones largas de mesa (mas de 200 minutos) ya no se rechazan con «El documento no cuadra» por el redondeo del precio por minuto; en esos casos la linea sale como 1 por el valor completo",
-      "Reportar una incidencia: boton del salvavidas arriba, con comentario, imagenes, captura de pantalla y pegar con Ctrl+V; crea el ticket en soporte con el registro y la version, y muestra el numero"
+      "Version que acompaña a la terminal 1.3.29 (tamaño de la letra ajustable en Parametros)"
     ],
     "windows": {
-      "fileName": "servidor-setup-1.3.28.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.28/servidor-setup-1.3.28.exe",
-      "sizeBytes": 141897455,
-      "sha256": "58391a41e1221e1dcb062856e413f774ae07b6fa2d04f84d4e9aa4207011ccb1"
+      "fileName": "servidor-setup-1.3.29.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-server-v1.3.29/servidor-setup-1.3.29.exe",
+      "sizeBytes": 141903534,
+      "sha256": "1f64b650c7bf2baaac067058ba452b15899525054cbd005ec2949eb86672799f"
     }
   }
 }
