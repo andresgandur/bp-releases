@@ -1,18 +1,17 @@
 {
   "latest": {
-    "version": "1.3.28",
-    "releaseDate": "2026-12-23",
+    "version": "1.3.29",
+    "releaseDate": "2026-12-24",
     "mandatory": false,
     "minSupportedVersion": "1.0.0",
     "notes": [
-      "Facturacion DIAN: las sesiones largas de mesa (mas de 200 minutos) ya no se rechazan con «El documento no cuadra» por el redondeo del precio por minuto; en esos casos la linea sale como 1 por el valor completo",
-      "Reportar una incidencia: boton del salvavidas arriba, con comentario, imagenes, captura de pantalla y pegar con Ctrl+V; crea el ticket en soporte con el registro y la version, y muestra el numero"
+      "Tamaño de la letra: en Parametros se puede aumentar el texto de todas las pantallas (110 a 150 %). Cada equipo guarda el suyo y, si no se toca, todo queda como estaba"
     ],
     "windows": {
-      "fileName": "terminal-setup-1.3.28.exe",
-      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.28/terminal-setup-1.3.28.exe",
-      "sizeBytes": 2692004,
-      "sha256": "d2bdb3c5a84beaf58bd4c6b66b52d2bad69e213cf4319e28a9728954143e3c15"
+      "fileName": "terminal-setup-1.3.29.exe",
+      "url": "https://github.com/andresgandur/bp-releases/releases/download/erp-v1.3.29/terminal-setup-1.3.29.exe",
+      "sizeBytes": 2696672,
+      "sha256": "adb2facbf941e5a91dec432bcb2b576774aacea179b2aeff4dce1bb743fc3e4d"
     }
   }
 }
